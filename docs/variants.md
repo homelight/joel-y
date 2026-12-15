@@ -14,6 +14,12 @@ Use this file as the running index for future Joel-y updates.
 - HomeLight-themed accessories.
 - Additional expressions and work states.
 
+## havana-finance
+
+- Release `havana-finance` is available as an optional outfit for the HomeLight retreat.
+- Joel-y wears a sea-teal quilted vest over an ivory linen guayabera, with sand-colored cuffed trousers and tobacco loafers with coral trim.
+- The v2 package includes nine animation states, sixteen clockwise look directions, and [build notes](releases/2026-12-15-havana-finance.md).
+
 ## Surfer — fresh rebuild
 
 - Date: 2026-09-16
