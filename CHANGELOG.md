@@ -2,14 +2,16 @@
 
 All notable Joel-y updates should be recorded here.
 
-## Unreleased
+## 2026-12-15 Havana Finance
 
-- Added `havana-finance` as a selectable Joel-y outfit for the HomeLight retreat, with nine animation states and sixteen look directions.
+- Made `havana-finance` the default Joel-y outfit for the HomeLight retreat, with nine animation states and sixteen look directions.
+- Updated the installable package and its contact sheet to match the versioned release.
+
+## 2026-09-16 Surfer
 - Rebuilt Surfer Joel-y from fresh high-resolution artwork after the previous surfer release was rolled back.
 - Added the full v2 atlas, nine animation states, 16 look directions, and attached yellow surfboard with blue wave.
 - Used magenta extraction to preserve teal clothing and blue details.
 - Added immutable release surfer-2026-09-16, source strips, motion previews, and independent QA reports.
-- Surfer becomes the branch's active package; main changes only after this PR is merged.
 
 ## 2026-07-31 Big Apple Vacation
 

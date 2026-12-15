@@ -8,11 +8,9 @@ The repo keeps the installable Codex pet files alongside source PNG frames and r
 
 ## Active Pet
 
-<img src="source/variants/surfer-2026-09-16/preview.png" alt="Joel-y surfer outfit" width="220">
+<img src="releases/havana-finance/previews/idle.gif" alt="Joel-y in the Havana finance outfit" width="192">
 
-- Active installable pet: Surfer Joel-y in `pet/joel-y/spritesheet.webp`
-- Every outfit, place, or primitive variant must regenerate the active spritesheet before release.
-- Release notes: `docs/releases/2026-09-16-surfer.md`
+`havana-finance` is the default Joel-y release. The [installable package](pet/joel-y/) contains the v2 atlas with nine animation states and sixteen look directions. See the [Havana Finance release notes](docs/releases/2026-12-15-havana-finance.md).
 
 ## Install Or Update
 
