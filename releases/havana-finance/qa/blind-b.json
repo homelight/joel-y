@@ -1,0 +1,88 @@
+{
+  "pairs": [
+    {
+      "pair": "horizontal-1",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "The lifted noses and chins point in opposite horizontal directions, with the pupils following."
+    },
+    {
+      "pair": "horizontal-2",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "The noses and visible cheek profiles point left in A and right in B."
+    },
+    {
+      "pair": "horizontal-3",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "The nose, chin, and iris placement show opposing rightward and leftward turns."
+    },
+    {
+      "pair": "horizontal-4",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "The noses project left in A and right in B, with matching gaze."
+    },
+    {
+      "pair": "horizontal-5",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A looks toward the left edge of its face, while B's nose and eyes point to the right."
+    },
+    {
+      "pair": "horizontal-6",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "The lowered faces still turn in opposite directions, visible in the nose and iris placement."
+    },
+    {
+      "pair": "horizontal-7",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "The nose and chin angle subtly right in A and left in B, despite the stronger downward tilt."
+    },
+    {
+      "pair": "vertical-1",
+      "A": "down",
+      "B": "up",
+      "reason": "A has a tucked chin and low pupils, while B has a lifted chin and high pupils."
+    },
+    {
+      "pair": "vertical-2",
+      "A": "up",
+      "B": "down",
+      "reason": "A's head tilts back and eyes rise, while B tucks the chin and lowers its eyes."
+    },
+    {
+      "pair": "vertical-3",
+      "A": "up",
+      "B": "down",
+      "reason": "A lifts its face and eyes, while B looks under lowered lids with the chin tucked."
+    },
+    {
+      "pair": "vertical-4",
+      "A": "down",
+      "B": "up",
+      "reason": "A's slightly tucked chin and eyes under lowered lids give a subtle downward look. B raises its chin and eyes."
+    },
+    {
+      "pair": "vertical-5",
+      "A": "down",
+      "B": "up",
+      "reason": "A bows its head and lowers its eyes. B tips its chin back and looks upward."
+    },
+    {
+      "pair": "vertical-6",
+      "A": "up",
+      "B": "down",
+      "reason": "A's chin and eyes lift, while both are lowered in B."
+    },
+    {
+      "pair": "vertical-7",
+      "A": "down",
+      "B": "up",
+      "reason": "A's chin sits lower and the visible iris is lower under its eyelid. B has a slightly raised chin and higher iris."
+    }
+  ]
+}

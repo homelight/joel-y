@@ -1,0 +1,21 @@
+{
+  "id": "havana-finance",
+  "displayName": "havana-finance",
+  "description": "Joel-y heads to the HomeLight retreat in Havana in a sea-teal quilted vest, an ivory linen guayabera, and sand-colored linen trousers.",
+  "createdAt": "2026-12-15",
+  "petJson": "pet.json",
+  "spritesheet": "spritesheet.webp",
+  "contactSheet": "contact-sheet.png",
+  "sourceVariant": "releases/havana-finance/source/base.png",
+  "tags": [
+    "havana",
+    "homeLight-retreat",
+    "finance-vest",
+    "guayabera",
+    "look-directions",
+    "v2"
+  ],
+  "sha256": "cd033e008313b0c0d42fde643c6f32b087e9227de85174228aaf2a5ca01810e1",
+  "validation": "qa/atlas-validation.json",
+  "visualReview": "qa/direction-semantics.json"
+}

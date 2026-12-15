@@ -1,0 +1,116 @@
+{
+  "directions": [
+    {
+      "direction": "000",
+      "expected": "up",
+      "observed": "up",
+      "verdict": "pass",
+      "evidence": "Both pupils sit beneath the top rims, with the nose raised and the underside of the chin visible."
+    },
+    {
+      "direction": "022.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "Nose and pupils shift slightly toward screen-right, while the lifted chin and upper-rim pupils keep the vertical gaze up."
+    },
+    {
+      "direction": "045",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "The nose rotates further toward screen-right and the elevated pupils and open underside of the chin read upward."
+    },
+    {
+      "direction": "067.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "The nose projects toward screen-right and the eyes aim a little above level under a slightly lifted chin."
+    },
+    {
+      "direction": "090",
+      "expected": "right",
+      "observed": "right",
+      "verdict": "pass",
+      "evidence": "The right-facing nose projects past the cheek and the visible iris aims horizontally toward the screen-right edge."
+    },
+    {
+      "direction": "112.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "evidence": "The nose still projects right of the face center while the chin rolls forward and both pupils settle low in their lids."
+    },
+    {
+      "direction": "135",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "evidence": "The nose remains to screen-right and the tucked chin, expanded forehead, and lowered pupils mark a downward gaze."
+    },
+    {
+      "direction": "157.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "evidence": "The face approaches frontal but the nose still points just right, while the brow drops over both downcast eyes."
+    },
+    {
+      "direction": "180",
+      "expected": "down",
+      "observed": "down",
+      "verdict": "pass",
+      "evidence": "The nose is centered and low, the chin is tucked, and both blue pupils sit at the lower rims."
+    },
+    {
+      "direction": "202.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "The nose steps slightly left of the face center and both pupils stay low beneath the prominent brow."
+    },
+    {
+      "direction": "225",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "The nose points screen-left with the opposite ear exposed, while the lowered face and eyes angle down."
+    },
+    {
+      "direction": "247.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "The nose projects clearly screen-left and the eyelids and slight chin tuck retain a small downward component."
+    },
+    {
+      "direction": "270",
+      "expected": "left",
+      "observed": "left",
+      "verdict": "pass",
+      "evidence": "The nose forms a leftward profile and the visible iris looks level toward the screen-left edge."
+    },
+    {
+      "direction": "292.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "evidence": "The nose points screen-left and the visible iris rises toward the upper eyelid with a mild lift of the chin."
+    },
+    {
+      "direction": "315",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "evidence": "Leftward nose projection persists as the chin rises and the visible iris sits high in its eye."
+    },
+    {
+      "direction": "337.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "evidence": "The tucked lateral turn leaves the nose slightly left, while the lifted chin and high pupils point mostly up."
+    }
+  ]
+}

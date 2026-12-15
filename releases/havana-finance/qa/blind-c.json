@@ -1,0 +1,88 @@
+{
+  "pairs": [
+    {
+      "pair": "horizontal-1",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "Both chins lift. The nose and gaze go toward the right in A and toward the left in B."
+    },
+    {
+      "pair": "horizontal-2",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A's nose points left with the visible ear on the right. B reverses the facial turn and looks right."
+    },
+    {
+      "pair": "horizontal-3",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A shows the ear on the left and the projecting nose on the right. B shows the opposite profile and gaze."
+    },
+    {
+      "pair": "horizontal-4",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A's nose and visible iris face left. B's nose and visible irises face right."
+    },
+    {
+      "pair": "horizontal-5",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "In A the lowered face and iris aim left. In B the nose and eyes sit to the right of the head."
+    },
+    {
+      "pair": "horizontal-6",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "Both faces tip down. A's nose is right of the head center and the exposed ear is left. Those cues reverse in B."
+    },
+    {
+      "pair": "horizontal-7",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "The steep downward tilt softens the turn, but A's exposed ear is on the left and its nose is offset right. B reverses those cues."
+    },
+    {
+      "pair": "vertical-1",
+      "A": "down",
+      "B": "up",
+      "reason": "A tucks its chin and looks below eye level. B lifts its chin, shows the underside of the jaw, and raises its pupils."
+    },
+    {
+      "pair": "vertical-2",
+      "A": "up",
+      "B": "down",
+      "reason": "A raises its chin and looks high to the right. B tucks its chin and directs its eyes down toward the right."
+    },
+    {
+      "pair": "vertical-3",
+      "A": "up",
+      "B": "down",
+      "reason": "A has a lifted jaw and elevated pupils. B has a bowed head and eyes directed lower."
+    },
+    {
+      "pair": "vertical-4",
+      "A": "down",
+      "B": "up",
+      "reason": "A has a slight chin dip and narrower lowered gaze. B raises the chin and pupils."
+    },
+    {
+      "pair": "vertical-5",
+      "A": "down",
+      "B": "up",
+      "reason": "A lowers its chin and gaze. B has a visibly lifted chin and eyes looking above the horizon."
+    },
+    {
+      "pair": "vertical-6",
+      "A": "up",
+      "B": "down",
+      "reason": "A tilts the nose and chin up and looks high to the left. B bows its head and directs its eyes below eye level."
+    },
+    {
+      "pair": "vertical-7",
+      "A": "down",
+      "B": "up",
+      "reason": "A's head and gaze tip down to the left. B's chin and gaze lift slightly to the left."
+    }
+  ]
+}

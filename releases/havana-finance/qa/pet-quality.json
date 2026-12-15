@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "atlas": "<build>/final/spritesheet.webp",
+  "encoded_bytes": 1742722,
+  "sha256": "cd033e008313b0c0d42fde643c6f32b087e9227de85174228aaf2a5ca01810e1",
+  "jump": {
+    "idle_baseline": 202,
+    "jump_baselines": [
+      202,
+      202,
+      169,
+      187,
+      202
+    ],
+    "airborne_lift_pixels": 33,
+    "landing_delta_pixels": 0
+  },
+  "look_registration": {
+    "neutral_center_x": 96.0,
+    "look_centers_x": [
+      96.5,
+      96.0,
+      96.0,
+      95.5,
+      96.0,
+      95.5,
+      95.5,
+      95.5,
+      95.5,
+      96.0,
+      96.0,
+      96.0,
+      95.5,
+      96.0,
+      95.5,
+      95.5
+    ],
+    "look_widths": [
+      73,
+      72,
+      72,
+      71,
+      72,
+      71,
+      71,
+      71,
+      73,
+      72,
+      72,
+      72,
+      73,
+      72,
+      71,
+      71
+    ],
+    "maximum_center_drift_pixels": 0.5,
+    "maximum_width_ratio": 1.028169014084507
+  },
+  "errors": [],
+  "warnings": [
+    "000 has transparent interior hole rows (y=200)",
+    "022.5 has transparent interior hole rows (y=200)",
+    "045 has transparent interior hole rows (y=200)",
+    "067.5 has transparent interior hole rows (y=200)",
+    "090 has transparent interior hole rows (y=200)",
+    "112.5 has transparent interior hole rows (y=200)",
+    "135 has transparent interior hole rows (y=200)",
+    "157.5 has transparent interior hole rows (y=200)",
+    "180 has transparent interior hole rows (y=200)",
+    "202.5 has transparent interior hole rows (y=200)",
+    "225 has transparent interior hole rows (y=200)",
+    "247.5 has transparent interior hole rows (y=200)",
+    "270 has transparent interior hole rows (y=200)",
+    "292.5 has transparent interior hole rows (y=200)",
+    "315 has transparent interior hole rows (y=200)",
+    "337.5 has transparent interior hole rows (y=200)",
+    "157.5->180 diff is a local outlier (1652 pixels vs neighbor average 957)"
+  ]
+}

@@ -4,6 +4,7 @@ All notable Joel-y updates should be recorded here.
 
 ## Unreleased
 
+- Added `havana-finance` as a selectable Joel-y outfit for the HomeLight retreat, with nine animation states and sixteen look directions.
 - Rebuilt Surfer Joel-y from fresh high-resolution artwork after the previous surfer release was rolled back.
 - Added the full v2 atlas, nine animation states, 16 look directions, and attached yellow surfboard with blue wave.
 - Used magenta extraction to preserve teal clothing and blue details.

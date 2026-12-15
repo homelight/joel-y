@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair":"horizontal-1","A":"screen-right","B":"screen-left","reason":"The raised noses and pupils point right in A and left in B, with the nearer ears on opposite sides."},
+    {"pair":"horizontal-2","A":"screen-left","B":"screen-right","reason":"The eye line and lifted nose point left in A and right in B."},
+    {"pair":"horizontal-3","A":"screen-right","B":"screen-left","reason":"The right-facing facial outline in A reverses in B, as does the gaze."},
+    {"pair":"horizontal-4","A":"screen-left","B":"screen-right","reason":"The nose and eye face the left edge in A and the right edge in B."},
+    {"pair":"horizontal-5","A":"screen-left","B":"screen-right","reason":"A's nose and downward gaze point left, while B's nose and gaze point right."},
+    {"pair":"horizontal-6","A":"screen-right","B":"screen-left","reason":"Both chins dip, with the facial features shifted to the right of the head in A and to the left in B."},
+    {"pair":"horizontal-7","A":"screen-right","B":"screen-left","reason":"The bowed head turns toward the right in A and the left in B, visible from the nose and more exposed ear."},
+    {"pair":"vertical-1","A":"down","B":"up","reason":"A bows its head and lowers its eyelids. B raises its chin, exposing the underside of the face, and its pupils look high."},
+    {"pair":"vertical-2","A":"up","B":"down","reason":"A raises its chin and gaze, while B tucks its chin and looks low."},
+    {"pair":"vertical-3","A":"up","B":"down","reason":"A's open eyes and nose angle upward, while B's low eyelids and tucked chin indicate a downward look."},
+    {"pair":"vertical-4","A":"down","B":"up","reason":"A's chin is slightly dipped and its pupils sit lower under the upper lids. B has a raised chin and visible upward gaze."},
+    {"pair":"vertical-5","A":"down","B":"up","reason":"A's gaze and chin drop toward the collar. B directs both its gaze and chin upward."},
+    {"pair":"vertical-6","A":"up","B":"down","reason":"A's face lifts above the collar and looks high, while B bows its head and looks low."},
+    {"pair":"vertical-7","A":"down","B":"up","reason":"A lowers its gaze and chin. B has a slightly raised nose and chin and a higher pupil position."}
+  ]
+}
